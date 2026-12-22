@@ -1,25 +1,25 @@
 [[Pango]]
 arch = "aarch64"
-git-tree-sha1 = "fc9d6993ba90c423fcba958f7b2b8a0898f9e9ad"
+git-tree-sha1 = "2d362b94b479f71a1050d87d80a2a4f4b3a673e7"
 os = "macos"
 
     [[Pango.download]]
-    sha256 = "1703a1ddc8c313b60625f8aa3b05dba9642ab93136369bba2d1628061d9f3dc6"
-    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.3/Pango.v1.58.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "49e247235926b6f886d443b7caf088672001e046b395618bd0025c21ce6a019c"
+    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.301/Pango.v1.58.301.aarch64-apple-darwin.tar.gz"
 [[Pango]]
 arch = "x86_64"
-git-tree-sha1 = "53b356991d774078858aba2de7ec20fc58363c06"
+git-tree-sha1 = "926bd9a296fa858239f96ad3d10b0f4dedae9512"
 libc = "glibc"
 os = "linux"
 
     [[Pango.download]]
-    sha256 = "91ea273c6506b22df4c58f48941ac752bc439e5014f1e23f9cd9b92bf590a41b"
-    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.3/Pango.v1.58.3.x86_64-linux-gnu.tar.gz"
+    sha256 = "6b8cc325edb51dd320395a77d7efc3077fa74cca6c3ef91be926fc4ebd712f8a"
+    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.301/Pango.v1.58.301.x86_64-linux-gnu.tar.gz"
 [[Pango]]
 arch = "x86_64"
-git-tree-sha1 = "8ab2847c69d9cb8fc7b34b9629ecfad690f8a4f4"
+git-tree-sha1 = "e7deed2ef18f17beca62f3ebac5c214ffeb2cb58"
 os = "windows"
 
     [[Pango.download]]
-    sha256 = "125cccb076f9a78a0937ff9547a889e729af230269805bf15c879747ee234128"
-    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.3/Pango.v1.58.3.x86_64-w64-mingw32.tar.gz"
+    sha256 = "458fc2a0f4fe76dbffced82a67a22eee38000fb91165645a1179136d468629f6"
+    url = "https://github.com/nsiccha/Pango_jll.jl/releases/download/dogfood-Pango-v1.58.301/Pango.v1.58.301.x86_64-w64-mingw32.tar.gz"
